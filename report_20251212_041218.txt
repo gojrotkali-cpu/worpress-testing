@@ -1,0 +1,22 @@
+WordPress Security Test Report
+==================================================
+Date: 2025-12-12 04:12:18
+Target: https://ppqita.com/
+
+Summary:
+- Total requests: 17
+- Duration: 106.4s
+- RPS: 0.2
+- Server status: UP (response: 0.12s)
+
+Vulnerabilities Found:
+- [MEDIUM] User Enumeration via REST API
+  Details: Found 3 users via API
+  Risk: MEDIUM
+
+Recommendations:
+- Restrict REST API access
+- Install security plugin
+- Use caching plugin (WP Rocket, W3 Total Cache)
+- Enable Cloudflare or similar protection
+- Keep WordPress and plugins updated

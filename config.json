@@ -1,0 +1,19 @@
+{
+    "testing": {
+        "default_duration": 30,
+        "default_threads": 10,
+        "max_requests_per_second": 50,
+        "timeout": 5
+    },
+    "security": {
+        "test_login": true,
+        "test_xmlrpc": true,
+        "test_rest_api": true,
+        "test_bruteforce": true
+    },
+    "reporting": {
+        "save_reports": true,
+        "report_format": "txt",
+        "verbose_output": true
+    }
+}

@@ -1,0 +1,5 @@
+# Masukkan URL website WordPress Anda di sini
+# Satu URL per baris
+https://bestkacafilm.com
+http://localhost/wordpress
+# https://website-lain.com
